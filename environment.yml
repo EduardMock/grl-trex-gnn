@@ -1,0 +1,17 @@
+name: lfgnn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - cuda-version=12.4
+  - pytorch>=2.1=cuda*
+  - rdkit
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - torch_geometric>=2.5
+      - trex-notation==0.1.0
