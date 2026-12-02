@@ -1,5 +1,7 @@
 # T-REX GNNs
 
+This was a project to investigate the expressivity of different graph neural network architectures for the prediction of properties of transition metal complexes (HOMO, LUMO, HOMO–LUMO gap and dipole moment). Molecules are encoded as T-REX graphs, and a ladder of increasingly expressive architectures is compared on three questions: can they distinguish cis/trans coordination isomers (expressivity), how does their inductive bias affect accuracy and sample efficiency, and how does information propagate with network depth.
+
 ## Install
 
 GPU used with CUDA 12.4
